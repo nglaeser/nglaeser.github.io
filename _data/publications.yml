@@ -5,9 +5,10 @@ pubs: [
     authors: [Sebastian Faust, <span class="me">Noemi Glaeser</span>, Marius Hagemann, Ziyan Qu],
     alpha: true,
     venues: ["ACM CCS 2026"],
-    # eprint: ,
-    # doi: ,
+    eprint: "2026/3008",
+    doi: "10.1145/3830454.3846741",
     # github: ,
+    zenodo: "23882489",
     tags: ["Bitcoin", "HTLC", "bribery attacks", "mechanism design"],
   },
   {
@@ -48,8 +49,8 @@ pubs: [
   {
     year: "2024",
     title: "Naysayer proofs",
-    authors: [István András Seres&#134;, <span class="me">Noemi Glaeser</span>&#134;, Joseph Bonneau],
-    authnote: "&#134;equal contribution",
+    authors: [István András Seres^, <span class="me">Noemi Glaeser</span>^, Joseph Bonneau],
+    authnote: "^equal contribution",
     alpha: false,
     venues: ["FC 2024", "CTB Workshop at EC'24"],
     eprint: "2023/1472",

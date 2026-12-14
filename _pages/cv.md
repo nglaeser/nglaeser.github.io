@@ -70,16 +70,18 @@ Service and Leadership
 
 **Program Committees**  
 2027: 
-<a target="_blank" href="http://ifca.ai/">FC</a>,
+<a target="_blank" href="https://fc27.ifca.ai/">FC</a>,
 <a target="_blank" href="https://www.esat.kuleuven.be/cosic/events/ct-rsa-2027/">CT-RSAC</a>  
+<!-- , -->
+<!-- <a target="_blank" href="https://www.sigsac.org/ccs/CCS2027/">CCS</a>   -->
 2026: 
-<a target="_blank" href="https://ifca.ai/">FC</a>,
+<a target="_blank" href="https://fc26.ifca.ai/">FC</a>,
 <a target="_blank" href="https://defiwork.shop/">DeFi</a>  
 2025: 
-<a target="_blank" href="https://ifca.ai/">FC</a>  
+<a target="_blank" href="https://fc25.ifca.ai/">FC</a>  
 2024: 
 <a target="_blank" href="https://isc24.cs.gmu.edu/">ISC</a>, 
-<a target="_blank" href="https://ifca.ai/">FC</a>  
+<a target="_blank" href="https://fc24.ifca.ai/">FC</a>  
 2023: 
 <a target="_blank" href="https://sp2024.ieee-security.org/cfposters.html">S&P Posters</a>, 
 <a target="_blank" href="https://www.ndss-symposium.org/ndss2023/attend/student-support/">NDSS Student Support</a>
@@ -87,7 +89,7 @@ Service and Leadership
 **External Reviewer**  
 <a target="_blank" href="https://eurocrypt.iacr.org/">EUROCRYPT</a> (2026), 
 <a target="_blank" href="https://2024.cansconference.org/">CANS</a> (2024), 
-<a target="_blank" href="https://www.acisp24.com/">ACISP</a> (2024), 
+<a target="_blank" href="https://acisp.org/">ACISP</a> (2024), 
 <a target="_blank" href="https://sp2024.ieee-security.org/past.html">S&P</a> (2024), 
 <a target="_blank" href="https://crypto.iacr.org/">CRYPTO</a> (2023), 
 <a target="_blank" href="https://www.sigsac.org/ccs.html">CCS</a> (2023, 2020), 

@@ -81,10 +81,11 @@ analytics:
 # Site Author
 author:
   name             : "Noemi Glaeser"
-  avatar           : "profile.png"
+  avatar           : "profile.jpg"
   bio              : "Applied cryptographer"
   # location         : "College Park, MD, USA"
   # location         : "Bochum, Germany"
+  location         : "Darmstadt, Germany"
   employer         :
   googlescholar    : "https://scholar.google.com/citations?user=NsdpCcgAAAAJ"
   dblp             : "https://dblp.org/pid/195/0134.html"
@@ -97,7 +98,7 @@ author:
   dribbble         :
   flickr           :
   facebook         :
-  farcaster        : "cryptonoemi"
+  # farcaster        : "cryptonoemi"
   foursquare       :
   github           : "nglaeser"
   google_plus      :
